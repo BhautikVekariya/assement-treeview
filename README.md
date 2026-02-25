@@ -44,3 +44,52 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+# 🌳 Tree View Component (React + TypeScript)
+
+A fully functional and reusable Tree View component built using **React + TypeScript**.
+
+This project replicates a modern hierarchical tree UI with:
+
+- Expand / Collapse
+- Add Child Node
+- Lazy Loading (Simulated API)
+- Clean Floating Card UI
+- Dotted Tree Connectors
+- Styled Root & Child Nodes
+
+---
+
+## 🚀 Features
+
+### ✅ 1. Expand / Collapse Nodes
+- Click on the circle to expand or collapse.
+- Lazy loads children on first expansion.
+
+### ✅ 2. Add Child Node
+- Click the `+` button to add a new child node.
+- New node is appended to the selected parent.
+
+### ✅ 3. Lazy Loading (Simulated API)
+- Children are loaded only when expanding a node for the first time.
+- Simulated using `setTimeout()`.
+
+### ✅ 4. Clean UI Template
+- Blue root node
+- Green child nodes
+- Dotted vertical & horizontal connectors
+- Floating white card layout
+- Minimal professional styling
+
+---
+
+## 🛠 Tech Stack
+
+- React
+- TypeScript
+- CSS (No UI libraries used)
+
+---
+
+## 📂 Project Structure
+

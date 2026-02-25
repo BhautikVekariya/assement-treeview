@@ -1,0 +1,88 @@
+.tree-container {
+  background: #f3f4f6;
+  padding: 60px;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.tree-node {
+  position: relative;
+  margin-left: 60px;
+}
+
+.tree-node::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -35px;
+  height: 100%;
+  border-left: 2px dotted #d6d6d6;
+}
+
+.node-header::before {
+  content: "";
+  position: absolute;
+  left: -35px;
+  top: 50%;
+  width: 35px;
+  border-top: 2px dotted #d6d6d6;
+}
+
+.node-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  padding: 8px 14px 8px 8px;
+  border-radius: 8px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  width: fit-content;
+  margin: 18px 0;
+}
+
+.node-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #fff;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.root-circle {
+  background: #2ea7e0;
+}
+
+.child-circle {
+  background: #8bd63c;
+}
+
+.node-label {
+  font-size: 14px;
+  color: #444;
+  min-width: 70px;
+}
+
+.add-btn {
+  border: none;
+  background: #f0f0f0;
+  border-radius: 4px;
+  width: 26px;
+  height: 26px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #e5e5e5;
+}
+
+.children {
+  margin-left: 40px;
+}

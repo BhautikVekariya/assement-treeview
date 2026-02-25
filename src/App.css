@@ -1,38 +1,99 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.tree-container {
+  background: #f3f4f6;
+  padding: 60px;
   min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Node wrapper */
+.tree-node {
+  position: relative;
+  margin-left: 60px;
+}
+
+/* Vertical dotted connector */
+.tree-node::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -35px;
+  height: 100%;
+  border-left: 2px dotted #d6d6d6;
+}
+
+/* Horizontal connector */
+.node-header::before {
+  content: "";
+  position: absolute;
+  left: -35px;
+  top: 50%;
+  width: 35px;
+  border-top: 2px dotted #d6d6d6;
+}
+
+/* Card */
+.node-header {
+  position: relative;
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  padding: 8px 14px 8px 8px;
+  border-radius: 8px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  width: fit-content;
+  margin: 18px 0;
+}
+
+/* Circle */
+.node-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  font-weight: 600;
+  color: #fff;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
-.App-link {
-  color: #61dafb;
+/* Root Blue */
+.root-circle {
+  background: #2ea7e0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Child Green */
+.child-circle {
+  background: #8bd63c;
+}
+
+/* Text */
+.node-label {
+  font-size: 14px;
+  color: #444;
+  min-width: 70px;
+}
+
+/* Plus Button */
+.add-btn {
+  margin-left: 6px;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 4px;
+  width: 26px;
+  height: 26px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #e5e5e5;
+}
+
+/* Children spacing */
+.children {
+  margin-left: 40px;
 }
